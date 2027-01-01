@@ -38,6 +38,7 @@ MoonSpace 是一个连接 AI 创造者、学生与产品团队的实践社区。
 | [`moonspace-ai.github.io`](https://github.com/MoonSpace-ai/moonspace-ai.github.io) | 官网源码：`content.json` / `learn.json` / `testing.json` + `build.py` / `check.py`，Pages 发布到 `https://moonspace-ai.github.io/` |
 | [`MoonSpace-logo-skill`](https://github.com/MoonSpace-ai/MoonSpace-logo-skill) | MoonSpace 品牌标识与多方向视觉探索技能（MIT） |
 | [`year-in-a-letter`](https://github.com/MoonSpace-ai/year-in-a-letter) | 「见字如年」：把年初的一句话，寄到年末再读一遍 |
+| [`community-works`](https://github.com/MoonSpace-ai/community-works) | 每期共学与共创作品的公开沉淀：源码、过程记录与贡献署名 |
 | [`moonspace-ai`](https://github.com/MoonSpace-ai/moonspace-ai) | 本仓库，组织门面与协作约定 |
 
 这里存放社区协作的源码、讨论与贡献留痕；原始记录、报名与作品提交表单在飞书知识库，精选展示在官网。三处分工见 [作品入库与官网回填规范](作品入库与官网回填规范.md)。
